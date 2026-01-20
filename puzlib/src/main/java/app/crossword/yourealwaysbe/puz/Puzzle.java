@@ -200,6 +200,9 @@ public class Puzzle implements Serializable{
     }
 
     public Box[] getBoxesList() {
+        if (boxes == null || boxes.length == 0) {
+            return new Box[0];
+        }
         Box[] result = new Box[boxes.length * boxes[0].length];
         int i = 0;
 

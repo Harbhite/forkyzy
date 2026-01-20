@@ -16,7 +16,7 @@ public class PuzImage implements Serializable {
     private int col;
     private int width;
     private int height;
-    private Object tag;
+    private transient Object tag;
 
     public PuzImage(String url, int row, int col, int width, int height) {
         this.url = url;
